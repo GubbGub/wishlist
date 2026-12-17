@@ -5,14 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jared's list</title>
 <meta name="description" content="A short Christmas list.">
-<meta name="theme-color" content="#0e1630">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f8f5ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f2ede4;--ink:#1d1d1f;--soft:#5c5c61;--rule:#dcd5c8;--btn:#1d1d1f;--btnink:#f2ede4;--ghost:#e7e1d5;--mark:#1a73e8;--blue:#1a73e8;--bluehover:#1765cc;--cash:#00d632;--cashhover:#00c22d;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000;--ink:#f5f5f7;--soft:#a8a8ad;--rule:#2c2c2e;--btn:#f5f5f7;--btnink:#000;--ghost:#1c1c1e;--mark:#8ab4f8;--blue:#1a73e8;--bluehover:#2b7de9;--cash:#00d632;--cashhover:#00c22d;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#000;--ink:#f5f5f7;--soft:#a8a8ad;--rule:#2c2c2e;--btn:#f5f5f7;--btnink:#000;--ghost:#1c1c1e;--mark:#8ab4f8;--blue:#1a73e8;--bluehover:#2b7de9;--cash:#00d632;--cashhover:#00c22d;color-scheme:dark}
+:root{--bg:#f8f5ef;--ink:#1d1d1f;--soft:#5c5c61;--rule:#e4ded3;--btn:#1d1d1f;--btnink:#f8f5ef;--ghost:#eee9e0;--mark:#1660c8;--blue:#1660c8;--bluehover:#1252ad;--cash:#00a82b;--cashhover:#009426;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000;--ink:#f5f5f7;--soft:#a8a8ad;--rule:#2c2c2e;--btn:#f5f5f7;--btnink:#000;--ghost:#1c1c1e;--mark:#8ab4f8;--blue:#1660c8;--logo:#5c96f0;--bluehover:#1d6ad6;--cash:#00a82b;--cashhover:#00b52e;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#000;--ink:#f5f5f7;--soft:#a8a8ad;--rule:#2c2c2e;--btn:#f5f5f7;--btnink:#000;--ghost:#1c1c1e;--mark:#8ab4f8;--blue:#1660c8;--logo:#5c96f0;--bluehover:#1d6ad6;--cash:#00a82b;--cashhover:#00b52e;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:430 17px/1.5 Inter,-apple-system,system-ui,sans-serif;overflow-x:clip;font-optical-sizing:auto;font-feature-settings:"cv11","ss03"}
 a{color:inherit}
@@ -21,9 +23,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 .col{max-width:720px;margin:0 auto;padding-left:24px;padding-right:24px}
 
 header.col{padding-top:72px;padding-bottom:32px}
-.fib{display:grid;grid-template-columns:repeat(4,24px);gap:8px 6px;margin:0 0 36px;font-size:12px;line-height:1;font-weight:450;font-variant-numeric:tabular-nums;color:var(--soft);user-select:none}
-.fib span{text-align:left}
-.fib .jb{color:var(--blue);font-weight:700}
+.logo{display:block;height:32px;width:auto;color:var(--logo,var(--blue));margin:0 0 30px}
 h1{font-weight:680;font-size:clamp(44px,9vw,72px);line-height:1.02;letter-spacing:-.03em;margin:0}
 header p{margin:16px 0 0;color:var(--soft);font-size:18px;font-weight:450}
 nav.col{display:flex;gap:20px;flex-wrap:wrap;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--rule)}
@@ -114,7 +114,7 @@ input[type=text]{width:100%;min-height:48px;font:16px Inter,system-ui,sans-serif
 </head>
 <body>
 <header class="col">
-  <div class="fib" aria-hidden="true"><span>0</span><span class="jb">1</span><span>1</span><span>2</span><span>3</span><span>5</span><span>8</span><span>13</span><span>21</span><span class="jb">34</span><span>55</span><span>89</span></div>
+  <svg class="logo" viewBox="15 -472 694 502" role="img" aria-label="Kappa"><path transform="scale(1,-1)" fill="currentColor" d="M689 128C689 150 671 153 663 153C654 153 641 149 641 125C641 53 609 28 570 28C530 29 516 77 516 114C516 195 550 312 587 374C590 377 592 383 592 390C592 405 583 427 574 436C569 442 557 449 545 449C539 449 533 448 528 443C441 363 377 307 243 174C255 218 256 255 256 295V328C256 413 211 452 153 452C43 452 35 336 35 316C35 294 53 291 61 291C70 291 83 295 83 319C83 391 115 416 154 416C194 415 208 367 208 330C208 249 174 132 137 70C130 63 127 54 127 44C127 18 148 -10 173 -10C181 -10 189 -7 197 0L481 270C469 226 468 189 468 149V116C468 31 513 -8 571 -8C681 -8 689 108 689 128Z"/></svg>
   <h1>Jared's list</h1>
   <p>Christmas 2026. No rush, late is completely fine.</p>
 </header>
