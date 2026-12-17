@@ -53,17 +53,6 @@
     "isbn": "9781250123824"
   },
   {
-    "id": "book-idea-factory",
-    "tier": "books",
-    "name": "The Idea Factory",
-    "detail": "Jon Gertner, Penguin paperback",
-    "price": 19,
-    "priceLabel": "$19",
-    "store": "Bookshop.org",
-    "url": "https://bookshop.org/book/9780143122791",
-    "isbn": "9780143122791"
-  },
-  {
     "id": "tee",
     "tier": "mid",
     "name": "Patagonia pocket tee",
@@ -173,49 +162,14 @@
     "split": true
   },
   {
-    "id": "book-immense-world",
+    "id": "book-practical-electronics",
     "tier": "books",
-    "name": "An Immense World",
-    "detail": "Ed Yong, paperback",
-    "isbn": "9780593133255",
-    "price": 20,
-    "priceLabel": "$20",
+    "name": "Practical Electronics",
+    "detail": "J. M. Hughes, O'Reilly paperback",
+    "isbn": "9781449373078",
+    "price": 39.99,
+    "priceLabel": "$39.99",
     "store": "Bookshop.org",
-    "url": "https://bookshop.org/book/9780593133255"
-  },
-  {
-    "id": "book-ultra-processed",
-    "tier": "books",
-    "name": "Ultra-Processed People",
-    "detail": "Chris van Tulleken, paperback",
-    "isbn": "9781324076261",
-    "price": 18.99,
-    "priceLabel": "$18.99",
-    "store": "Bookshop.org",
-    "url": "https://bookshop.org/book/9781324076261"
-  },
-  {
-    "id": "book-drug-deal",
-    "tier": "books",
-    "name": "The Great American Drug Deal",
-    "detail": "Peter Kolchinsky, paperback",
-    "isbn": "9781733058919",
-    "price": 20,
-    "priceLabel": "~$20",
-    "store": "Bookshop.org",
-    "url": "https://bookshop.org/book/9781733058919",
-    "cover": "https://books.google.com/books/content?vid=ISBN9781733058919&printsec=frontcover&img=1&zoom=1"
-  },
-  {
-    "id": "book-feynmans-rainbow",
-    "tier": "books",
-    "name": "Feynman's Rainbow",
-    "detail": "Leonard Mlodinow, Vintage paperback",
-    "isbn": "9780307946492",
-    "price": 17,
-    "priceLabel": "$17",
-    "store": "Bookshop.org",
-    "url": "https://bookshop.org/book/9780307946492",
-    "cover": "https://books.google.com/books/content?vid=ISBN9780307946492&printsec=frontcover&img=1&zoom=1"
+    "url": "https://bookshop.org/book/9781449373078"
   }
 ]
