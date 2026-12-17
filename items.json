@@ -88,7 +88,8 @@
     "detail": "Classic Fit, Small, New Forest",
     "price": 118,
     "store": "Ralph Lauren",
-    "url": "https://www.ralphlauren.com/men/the-iconic-mesh-polo-shirt---all-fits/401480-P.html"
+    "url": "https://www.ralphlauren.com/men/the-iconic-mesh-polo-shirt---all-fits/401480-P.html",
+    "split": true
   },
   {
     "id": "chinos",
@@ -98,7 +99,8 @@
     "price": 125,
     "priceLabel": "$125",
     "store": "Ralph Lauren",
-    "url": "https://www.ralphlauren.com/men-clothing-pants/bedford-stretch-chino-pant-%E2%80%93-all-fits/422769-CH.html"
+    "url": "https://www.ralphlauren.com/men-clothing-pants/bedford-stretch-chino-pant-%E2%80%93-all-fits/422769-CH.html",
+    "split": true
   },
   {
     "id": "snapt",
