@@ -21,43 +21,47 @@
   },
   {
     "id": "book-enchiridion",
-    "tier": "under25",
+    "tier": "books",
     "name": "The Enchiridion",
-    "detail": "Epictetus, paperback",
+    "detail": "Epictetus, Dover Thrift edition",
     "price": 5,
-    "priceLabel": "~$5",
+    "priceLabel": "$5",
     "store": "Bookshop.org",
-    "url": "https://bookshop.org/search?keywords=Enchiridion+Epictetus"
+    "url": "https://bookshop.org/book/9780486433592",
+    "isbn": "9780486433592"
   },
   {
     "id": "book-1984",
-    "tier": "under25",
+    "tier": "books",
     "name": "1984",
-    "detail": "George Orwell, paperback",
-    "price": 11,
-    "priceLabel": "~$11",
+    "detail": "George Orwell, Signet Classics paperback",
+    "price": 12,
+    "priceLabel": "$12",
     "store": "Bookshop.org",
-    "url": "https://bookshop.org/search?keywords=1984+George+Orwell"
+    "url": "https://bookshop.org/book/9780451524935",
+    "isbn": "9780451524935"
   },
   {
     "id": "book-factfulness",
-    "tier": "under25",
+    "tier": "books",
     "name": "Factfulness",
-    "detail": "Hans Rosling, paperback",
-    "price": 18,
-    "priceLabel": "~$18",
+    "detail": "Hans Rosling, Paperback",
+    "price": 18.99,
+    "priceLabel": "$18.99",
     "store": "Bookshop.org",
-    "url": "https://bookshop.org/search?keywords=Factfulness+Hans+Rosling"
+    "url": "https://bookshop.org/book/9781250123824",
+    "isbn": "9781250123824"
   },
   {
     "id": "book-idea-factory",
-    "tier": "under25",
+    "tier": "books",
     "name": "The Idea Factory",
-    "detail": "Jon Gertner, paperback",
-    "price": 20,
-    "priceLabel": "~$20",
+    "detail": "Jon Gertner, Penguin paperback",
+    "price": 19,
+    "priceLabel": "$19",
     "store": "Bookshop.org",
-    "url": "https://bookshop.org/search?keywords=The+Idea+Factory+Jon+Gertner"
+    "url": "https://bookshop.org/book/9780143122791",
+    "isbn": "9780143122791"
   },
   {
     "id": "tee",
