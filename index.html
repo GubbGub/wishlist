@@ -57,6 +57,7 @@ ul{list-style:none;margin:0;padding:0}
 .book .price{text-align:left;font-size:14px;margin-top:2px}
 .book .status{margin-top:4px}
 .book .acts{grid-template-columns:1fr;max-width:none;margin-top:10px;gap:8px}
+.book .btn{font-size:14px;padding:0 8px;white-space:nowrap}
 
 .seed{margin-top:56px;padding:40px 0 8px;border-top:1px solid var(--rule)}
 .seed .name{font-size:24px;font-weight:600}
@@ -181,7 +182,7 @@ function state(it){
   return { cls, status, split };
 }
 const acts = (it, s) => `<div class="acts">
-  <a class="btn buy" href="${esc(it.url)}" target="_blank" rel="noopener">Buy at ${esc(it.store)}</a>
+  <a class="btn buy" href="${esc(it.url)}" target="_blank" rel="noopener">${it.tier === 'books' ? 'Buy this copy' : 'Buy at ' + esc(it.store)}</a>
   <button class="btn claim" type="button" data-claim="${esc(it.id)}">${s.split ? 'Join in' : "I'm getting this"}</button>
 </div>`;
 
