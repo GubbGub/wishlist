@@ -171,5 +171,49 @@
     "priceLabel": "$39.99",
     "store": "Bookshop.org",
     "url": "https://bookshop.org/book/9781449373078"
+  },
+  {
+    "id": "book-source-code",
+    "tier": "books",
+    "name": "Source Code",
+    "detail": "Bill Gates, Knopf hardcover",
+    "isbn": "9780593801581",
+    "price": 30,
+    "priceLabel": "$30",
+    "store": "Bookshop.org",
+    "url": "https://bookshop.org/book/9780593801581"
+  },
+  {
+    "id": "book-mind-at-play",
+    "tier": "books",
+    "name": "A Mind at Play",
+    "detail": "Soni and Goodman, paperback",
+    "isbn": "9781476766690",
+    "price": 18.99,
+    "priceLabel": "$18.99",
+    "store": "Bookshop.org",
+    "url": "https://bookshop.org/book/9781476766690"
+  },
+  {
+    "id": "book-how-to-solve-it",
+    "tier": "books",
+    "name": "How to Solve It",
+    "detail": "G. Polya, Princeton paperback",
+    "isbn": "9780691164076",
+    "price": 19.95,
+    "priceLabel": "$19.95",
+    "store": "Bookshop.org",
+    "url": "https://bookshop.org/book/9780691164076"
+  },
+  {
+    "id": "book-idea-factory",
+    "tier": "books",
+    "name": "The Idea Factory",
+    "detail": "Jon Gertner, Penguin paperback",
+    "isbn": "9780143122791",
+    "price": 19,
+    "priceLabel": "$19",
+    "store": "Bookshop.org",
+    "url": "https://bookshop.org/book/9780143122791"
   }
 ]
