@@ -192,7 +192,7 @@ function render(){
     box.innerHTML = list.map(it => {
       const s = state(it);
       if (box.classList.contains('shelf')) return `<div class="book ${s.cls}" id="item-${esc(it.id)}">
-        <img src="https://covers.openlibrary.org/b/isbn/${esc(it.isbn)}-L.jpg" alt="Cover of ${esc(it.name)}" loading="lazy">
+        <img src="${esc(it.cover || 'https://covers.openlibrary.org/b/isbn/' + it.isbn + '-L.jpg')}" alt="Cover of ${esc(it.name)}" loading="lazy">
         <div class="name">${esc(it.name)}</div>
         <div class="detail">${esc(it.detail)}</div>
         <div class="price">${esc(money(it))}</div>
