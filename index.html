@@ -10,9 +10,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f2ede4;--ink:#1d1d1f;--soft:#5c5c61;--rule:#dcd5c8;--btn:#1d1d1f;--btnink:#f2ede4;--ghost:#e7e1d5;--mark:#2f4796;--tint:#dfe0e6;--tintink:#2a3f86;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000;--ink:#f5f5f7;--soft:#a8a8ad;--rule:#2c2c2e;--btn:#f5f5f7;--btnink:#000;--ghost:#1c1c1e;--mark:#a9bcf3;--tint:#1a2036;--tintink:#c3d0fa;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#000;--ink:#f5f5f7;--soft:#a8a8ad;--rule:#2c2c2e;--btn:#f5f5f7;--btnink:#000;--ghost:#1c1c1e;--mark:#a9bcf3;--tint:#1a2036;--tintink:#c3d0fa;color-scheme:dark}
+:root{--bg:#f2ede4;--ink:#1d1d1f;--soft:#5c5c61;--rule:#dcd5c8;--btn:#1d1d1f;--btnink:#f2ede4;--ghost:#e7e1d5;--mark:#1a73e8;--blue:#1a73e8;--bluehover:#1765cc;--cash:#00d632;--cashhover:#00c22d;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000;--ink:#f5f5f7;--soft:#a8a8ad;--rule:#2c2c2e;--btn:#f5f5f7;--btnink:#000;--ghost:#1c1c1e;--mark:#8ab4f8;--blue:#1a73e8;--bluehover:#2b7de9;--cash:#00d632;--cashhover:#00c22d;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#000;--ink:#f5f5f7;--soft:#a8a8ad;--rule:#2c2c2e;--btn:#f5f5f7;--btnink:#000;--ghost:#1c1c1e;--mark:#8ab4f8;--blue:#1a73e8;--bluehover:#2b7de9;--cash:#00d632;--cashhover:#00c22d;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:430 17px/1.5 Inter,-apple-system,system-ui,sans-serif;overflow-x:clip;font-optical-sizing:auto;font-feature-settings:"cv11","ss03"}
 a{color:inherit}
@@ -20,7 +20,10 @@ button{font:inherit;cursor:pointer;color:inherit}
 :focus-visible{outline:2px solid var(--mark);outline-offset:2px}
 .col{max-width:720px;margin:0 auto;padding-left:24px;padding-right:24px}
 
-header.col{padding-top:96px;padding-bottom:32px}
+header.col{padding-top:72px;padding-bottom:32px}
+.fib{display:grid;grid-template-columns:repeat(4,24px);gap:8px 6px;margin:0 0 36px;font-size:12px;line-height:1;font-weight:450;font-variant-numeric:tabular-nums;color:var(--soft);user-select:none}
+.fib span{text-align:left}
+.fib .jb{color:var(--blue);font-weight:700}
 h1{font-weight:680;font-size:clamp(44px,9vw,72px);line-height:1.02;letter-spacing:-.03em;margin:0}
 header p{margin:16px 0 0;color:var(--soft);font-size:18px;font-weight:450}
 nav.col{display:flex;gap:20px;flex-wrap:wrap;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--rule)}
@@ -42,7 +45,8 @@ ul{margin-top:12px}
 .row .btn{white-space:nowrap}
 .btn{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border-radius:12px;font-size:15px;font-weight:560;text-decoration:none;border:0;background:var(--ghost);color:var(--ink);text-align:center}
 .btn.buy{background:var(--btn);color:var(--btnink)}
-.btn.claim{background:var(--tint);color:var(--tintink)}
+.btn.claim{background:var(--blue);color:#fff}
+.btn.claim:hover{background:var(--bluehover);opacity:1}
 .btn:hover{opacity:.85}
 .taken .name,.taken .detail,.taken img{opacity:.4}
 .taken .claim{visibility:hidden}
@@ -52,8 +56,32 @@ ul{margin-top:12px}
 .jared .taken .name,.jared .taken .detail,.jared .taken img{opacity:1}
 .undo{background:none;border:0;padding:0 0 0 8px;font-size:14px;color:var(--soft);text-decoration:underline}
 
+.cart{margin-top:20px;background:var(--ghost);border-radius:18px;padding:8px 24px}
+.ci{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;row-gap:2px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.ci:last-of-type{border-bottom:0}
+.ci .name{font-size:17px}
+.ci .price{font-size:17px}
+.ci .detail{font-size:14px}
+.ci .tag{color:var(--mark);font-weight:550}
+.ci .cacts{grid-column:1/-1;display:flex;align-items:center;gap:18px;margin-top:10px}
+.ci .btn{min-height:36px;font-size:14px;padding:0 14px;white-space:nowrap}
+.ci .undo{padding:0;font-size:14px}
+.total{display:flex;justify-content:space-between;padding:18px 0;border-top:1px solid var(--rule);font-weight:600;font-size:17px}
+.total small{display:block;color:var(--soft);font-weight:450;font-size:13px}
 .shelf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 20px;margin-top:28px}
-@media(max-width:640px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.cart{margin-top:20px;background:var(--ghost);border-radius:18px;padding:8px 24px}
+.ci{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;row-gap:2px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.ci:last-of-type{border-bottom:0}
+.ci .name{font-size:17px}
+.ci .price{font-size:17px}
+.ci .detail{font-size:14px}
+.ci .tag{color:var(--mark);font-weight:550}
+.ci .cacts{grid-column:1/-1;display:flex;align-items:center;gap:18px;margin-top:10px}
+.ci .btn{min-height:36px;font-size:14px;padding:0 14px;white-space:nowrap}
+.ci .undo{padding:0;font-size:14px}
+.total{display:flex;justify-content:space-between;padding:18px 0;border-top:1px solid var(--rule);font-weight:600;font-size:17px}
+.total small{display:block;color:var(--soft);font-weight:450;font-size:13px}
+.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .book{display:flex;flex-direction:column}
 .book img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:6px;background:var(--ghost);display:block}
 .book .name{font-size:16px;margin-top:14px;line-height:1.3}
@@ -66,8 +94,9 @@ ul{margin-top:12px}
 .seed{margin-top:40px;padding:72px 0 24px;text-align:center}
 .seed .name{font-size:36px;font-weight:680;letter-spacing:-.022em}
 .seed p{color:var(--soft);font-size:18px;font-weight:450;margin:10px 0 24px}
-.seed .btn{display:inline-flex;justify-content:center;min-width:260px;min-height:52px;font-size:17px}
-footer.col{padding-top:40px;padding-bottom:64px;color:var(--soft);font-size:14px}
+.seed .btn{display:inline-flex;justify-content:center;min-width:260px;min-height:52px;font-size:17px;font-weight:650;border-radius:999px;background:var(--cash);color:#fff}
+.seed .btn:hover{background:var(--cashhover);opacity:1}
+footer.col{padding-top:48px;padding-bottom:64px;color:var(--soft);font-size:14px;text-align:center}
 
 dialog{border:0;border-radius:18px;background:var(--bg);color:var(--ink);padding:28px;width:min(420px,calc(100vw - 32px));box-shadow:0 20px 60px rgba(0,0,0,.35)}
 dialog::backdrop{background:rgba(0,0,0,.5)}
@@ -78,20 +107,23 @@ input[type=text]{width:100%;min-height:48px;font:16px Inter,system-ui,sans-serif
 .chk{display:flex;gap:10px;align-items:center;margin-top:14px}
 .chk input{width:20px;height:20px;accent-color:var(--mark)}
 .dacts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.hint{font-size:14px;color:var(--soft);margin:14px 0 0}
 .err{font-size:14px;color:#c0392b;min-height:20px;margin-top:10px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <header class="col">
+  <div class="fib" aria-hidden="true"><span>0</span><span class="jb">1</span><span>1</span><span>2</span><span>3</span><span>5</span><span>8</span><span>13</span><span>21</span><span class="jb">34</span><span>55</span><span>89</span></div>
   <h1>Jared's list</h1>
   <p>Christmas 2026. No rush, late is completely fine.</p>
 </header>
 <nav class="col">
-  <a href="#books">Books</a><a href="#under25">Under $25</a><a href="#mid">$25 to $75</a><a href="#big">Bigger</a><a href="#seed">Seed money</a>
+  <a href="#books">Books</a><a href="#under25">Under $25</a><a href="#mid">$25 to $75</a><a href="#big">Bigger</a><a href="#seed">Seed money</a><a href="#yours" id="yoursLink" hidden>Yours</a>
   <span class="end"><button type="button" id="themeBtn"></button><button type="button" id="modeBtn"></button></span>
 </nav>
 <main class="col">
+  <section id="yours" hidden><h2>Yours</h2><p class="note">What you marked. Only you see this list.</p><div class="cart" id="cart"></div></section>
   <section id="books"><h2>Books</h2><p class="note">These exact editions.</p><div class="shelf" data-tier="books"></div></section>
   <section id="under25"><h2>Under $25</h2><ul data-tier="under25"></ul></section>
   <section id="mid"><h2>$25 to $75</h2><ul data-tier="mid"></ul></section>
@@ -102,7 +134,7 @@ input[type=text]{width:100%;min-height:48px;font:16px Inter,system-ui,sans-serif
     <a class="btn buy" id="cashLink" target="_blank" rel="noopener"></a>
   </section>
 </main>
-<footer class="col" id="foot"></footer>
+<footer class="col" id="foot">Made by Jared Bridgewater, Christmas 2026.</footer>
 
 <dialog id="claimDlg">
   <form id="claimForm">
@@ -111,10 +143,11 @@ input[type=text]{width:100%;min-height:48px;font:16px Inter,system-ui,sans-serif
     <label for="cName">Your name</label>
     <input type="text" id="cName" autocomplete="given-name" maxlength="40" required>
     <label class="chk" id="cSplitRow"><input type="checkbox" id="cSplit"> Open to splitting it</label>
+    <p class="hint">You can undo this later, but only on this phone or computer.</p>
     <div class="err" id="cErr"></div>
     <div class="dacts">
       <button class="btn" type="button" id="cCancel">Cancel</button>
-      <button class="btn buy" id="cOk" type="submit">Mark it</button>
+      <button class="btn claim" id="cOk" type="submit">Mark it</button>
     </div>
   </form>
 </dialog>
@@ -191,6 +224,29 @@ const acts = (it, s) => `<div class="acts">
   <button class="btn claim" type="button" data-claim="${esc(it.id)}">${s.split ? 'Join in' : "I'm getting this"}</button>
 </div>`;
 
+function renderYours(){
+  const mineIds = mine();
+  const list = isJared() ? [] : claims.filter(c => mineIds[c.id]).map(c => ({ c, it: items.find(i => i.id === c.item) })).filter(x => x.it);
+  $('yours').hidden = $('yoursLink').hidden = !list.length;
+  if (!list.length) return;
+  let total = 0, approx = false, anySplit = false;
+  const rows = list.map(({ c, it }) => {
+    total += Number(it.price) || 0;
+    if (/^~|\+$/.test(it.priceLabel || '')) approx = true;
+    if (c.split) anySplit = true;
+    const book = it.tier === 'books';
+    return `<div class="ci">
+      <span class="name">${esc(it.name)}</span><span class="price">${esc(money(it))}</span>
+      ${book ? '' : `<span class="detail">${esc(it.detail)}</span>`}
+      ${c.split ? '<span class="detail tag">Splitting</span>' : ''}
+      <div class="cacts"><a class="btn buy" href="${esc(it.url)}" target="_blank" rel="noopener">${book ? 'Buy this copy' : 'Buy at ' + esc(it.store)}</a>
+      <button class="undo" type="button" data-undo="${esc(c.id)}">Undo</button></div>
+    </div>`;
+  }).join('');
+  const t = '$' + (Number.isInteger(total) ? total : total.toFixed(2));
+  $('cart').innerHTML = rows + `<div class="total"><span>Total${anySplit ? '<small>Split gifts counted at full price</small>' : ''}</span><span>${approx ? '~' : ''}${t}</span></div>`;
+}
+
 function render(){
   for (const box of document.querySelectorAll('[data-tier]')) {
     const list = items.filter(i => i.tier === box.dataset.tier);
@@ -210,7 +266,7 @@ function render(){
         ${acts(it, s)}</li>`;
     }).join('');
   }
-  $('foot').textContent = isJared() ? 'Claims are hidden in this view.' : 'Only family sees who is getting what.';
+  renderYours();
 }
 
 document.addEventListener('click', e => {
