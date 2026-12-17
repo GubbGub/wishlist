@@ -13,8 +13,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f8f5ef;--ink:#1d1d1f;--soft:#5c5c61;--rule:#e4ded3;--btn:#1d1d1f;--btnink:#f8f5ef;--ghost:#eee9e0;--mark:#1660c8;--blue:#1660c8;--bluehover:#1252ad;--cash:#00a82b;--cashhover:#009426;color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000;--ink:#f5f5f7;--soft:#a8a8ad;--rule:#2c2c2e;--btn:#f5f5f7;--btnink:#000;--ghost:#1c1c1e;--mark:#8ab4f8;--blue:#1660c8;--logo:#5c96f0;--bluehover:#1d6ad6;--cash:#00a82b;--cashhover:#00b52e;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#000;--ink:#f5f5f7;--soft:#a8a8ad;--rule:#2c2c2e;--btn:#f5f5f7;--btnink:#000;--ghost:#1c1c1e;--mark:#8ab4f8;--blue:#1660c8;--logo:#5c96f0;--bluehover:#1d6ad6;--cash:#00a82b;--cashhover:#00b52e;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000;--ink:#f5f5f7;--soft:#a8a8ad;--rule:#2c2c2e;--btn:#f5f5f7;--btnink:#000;--ghost:#1c1c1e;--mark:#8ab4f8;--blue:#1660c8;--bluehover:#1d6ad6;--cash:#00a82b;--cashhover:#00b52e;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#000;--ink:#f5f5f7;--soft:#a8a8ad;--rule:#2c2c2e;--btn:#f5f5f7;--btnink:#000;--ghost:#1c1c1e;--mark:#8ab4f8;--blue:#1660c8;--bluehover:#1d6ad6;--cash:#00a82b;--cashhover:#00b52e;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:430 17px/1.5 Inter,-apple-system,system-ui,sans-serif;overflow-x:clip;font-optical-sizing:auto;font-feature-settings:"cv11","ss03"}
 a{color:inherit}
@@ -22,14 +22,17 @@ button{font:inherit;cursor:pointer;color:inherit}
 :focus-visible{outline:2px solid var(--mark);outline-offset:2px}
 .col{max-width:720px;margin:0 auto;padding-left:24px;padding-right:24px}
 
-header.col{padding-top:72px;padding-bottom:32px}
-.logo{display:block;height:32px;width:auto;color:var(--logo,var(--blue));margin:0 0 30px}
-h1{font-weight:680;font-size:clamp(44px,9vw,72px);line-height:1.02;letter-spacing:-.03em;margin:0}
+.top{display:flex;justify-content:flex-end;gap:18px;padding-top:20px}
+.top button{background:none;border:0;padding:10px 0;font-size:14px;font-weight:500;color:var(--soft)}
+.top button:hover{color:var(--ink)}
+header.col{padding-top:56px;padding-bottom:32px}
+h1{text-wrap:balance;font-weight:680;font-size:clamp(44px,9vw,72px);line-height:1.02;letter-spacing:-.03em;margin:0}
 header p{margin:16px 0 0;color:var(--soft);font-size:18px;font-weight:450}
-nav.col{display:flex;gap:20px;flex-wrap:wrap;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--rule)}
+nav.col{display:flex;gap:22px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;white-space:nowrap;align-items:center;padding-bottom:12px;border-bottom:1px solid var(--rule)}
+nav.col::-webkit-scrollbar{display:none}
+nav a{flex:none}
 nav a,nav button{font-size:15px;font-weight:500;color:var(--soft);text-decoration:none;background:none;border:0;padding:10px 0}
 nav a:hover,nav button:hover{color:var(--ink)}
-nav .end{margin-left:auto;display:flex;gap:16px}
 
 section{padding-top:88px}
 h2{font-size:30px;font-weight:680;letter-spacing:-.022em;line-height:1.15;color:var(--ink);margin:0}
@@ -40,20 +43,24 @@ ul{margin-top:12px}
 .name{font-size:19px;font-weight:580;letter-spacing:-.01em}
 .price{font-size:19px;font-weight:580;font-variant-numeric:tabular-nums;color:var(--ink);text-align:right}
 .detail{grid-column:1/-1;color:var(--soft);font-size:15px;font-weight:450}
+.row .detail{grid-column:1}
+.store{color:var(--soft);font-size:14px;font-weight:450;text-align:right;white-space:nowrap;padding-top:1px}
 .status{grid-column:1/-1;font-size:14px;font-weight:550;color:var(--mark);display:none;margin-top:6px}
-.acts{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:14px;max-width:470px}
+.acts{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px;max-width:400px}
 .row .btn{white-space:nowrap}
 .btn{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border-radius:12px;font-size:15px;font-weight:560;text-decoration:none;border:0;background:var(--ghost);color:var(--ink);text-align:center}
 .btn.buy{background:var(--btn);color:var(--btnink)}
 .btn.claim{background:var(--blue);color:#fff}
 .btn.claim:hover{background:var(--bluehover);opacity:1}
 .btn:hover{opacity:.85}
-.taken .name,.taken .detail,.taken img{opacity:.4}
+.taken .name,.taken .detail,.taken .price,.taken .store,.taken img{opacity:.4}
 .taken .claim{visibility:hidden}
 .taken .status,.split .status,.multi .status{display:block}
 .jared .status{display:none!important}
-.jared .claim{visibility:hidden}
-.jared .taken .name,.jared .taken .detail,.jared .taken img{opacity:1}
+.jared .claim{display:none}
+.jared .acts{grid-template-columns:minmax(0,1fr);max-width:195px}
+.jared .book .acts{max-width:none}
+.jared .taken .name,.jared .taken .detail,.jared .taken .price,.jared .taken .store,.jared .taken img{opacity:1}
 .undo{background:none;border:0;padding:0 0 0 8px;font-size:14px;color:var(--soft);text-decoration:underline}
 
 .cart{margin-top:20px;background:var(--ghost);border-radius:18px;padding:8px 24px}
@@ -87,13 +94,14 @@ ul{margin-top:12px}
 .book .name{font-size:16px;margin-top:14px;line-height:1.3}
 .book .detail{font-size:14px;flex:1}
 .book .price{text-align:left;font-size:16px;margin-top:6px}
-.book .status{margin-top:4px}
+.book .status{display:block;min-height:21px;margin-top:4px}
+.jared .book .status{display:block!important;visibility:hidden;min-height:0;margin:0}
 .book .acts{grid-template-columns:1fr;max-width:none;margin-top:10px;gap:8px}
 .book .btn{font-size:14px;padding:0 8px;white-space:nowrap}
 
 .seed{margin-top:40px;padding:72px 0 24px;text-align:center}
 .seed .name{font-size:36px;font-weight:680;letter-spacing:-.022em}
-.seed p{color:var(--soft);font-size:18px;font-weight:450;margin:10px 0 24px}
+.seed p{text-wrap:balance;color:var(--soft);font-size:18px;font-weight:450;margin:10px 0 24px}
 .seed .btn{display:inline-flex;justify-content:center;min-width:260px;min-height:52px;font-size:17px;font-weight:650;border-radius:999px;background:var(--cash);color:#fff}
 .seed .btn:hover{background:var(--cashhover);opacity:1}
 footer.col{padding-top:48px;padding-bottom:64px;color:var(--soft);font-size:14px;text-align:center}
@@ -113,14 +121,13 @@ input[type=text]{width:100%;min-height:48px;font:16px Inter,system-ui,sans-serif
 </style>
 </head>
 <body>
+<div class="col top"><button type="button" id="themeBtn"></button><button type="button" id="modeBtn"></button></div>
 <header class="col">
-  <svg class="logo" viewBox="15 -472 694 502" role="img" aria-label="Kappa"><path transform="scale(1,-1)" fill="currentColor" d="M689 128C689 150 671 153 663 153C654 153 641 149 641 125C641 53 609 28 570 28C530 29 516 77 516 114C516 195 550 312 587 374C590 377 592 383 592 390C592 405 583 427 574 436C569 442 557 449 545 449C539 449 533 448 528 443C441 363 377 307 243 174C255 218 256 255 256 295V328C256 413 211 452 153 452C43 452 35 336 35 316C35 294 53 291 61 291C70 291 83 295 83 319C83 391 115 416 154 416C194 415 208 367 208 330C208 249 174 132 137 70C130 63 127 54 127 44C127 18 148 -10 173 -10C181 -10 189 -7 197 0L481 270C469 226 468 189 468 149V116C468 31 513 -8 571 -8C681 -8 689 108 689 128Z"/></svg>
   <h1>Jared's list</h1>
   <p>Christmas 2026. No rush, late is completely fine.</p>
 </header>
 <nav class="col">
   <a href="#books">Books</a><a href="#under25">Under $25</a><a href="#mid">$25 to $75</a><a href="#big">Bigger</a><a href="#seed">Seed money</a><a href="#yours" id="yoursLink" hidden>Yours</a>
-  <span class="end"><button type="button" id="themeBtn"></button><button type="button" id="modeBtn"></button></span>
 </nav>
 <main class="col">
   <section id="yours" hidden><h2>Yours</h2><p class="note">What you marked. Only you see this list.</p><div class="cart" id="cart"></div></section>
@@ -220,7 +227,7 @@ function state(it){
   return { cls, status, split };
 }
 const acts = (it, s) => `<div class="acts">
-  <a class="btn buy" href="${esc(it.url)}" target="_blank" rel="noopener">${it.tier === 'books' ? 'Buy this copy' : 'Buy at ' + esc(it.store)}</a>
+  <a class="btn buy" href="${esc(it.url)}" target="_blank" rel="noopener">${it.tier === 'books' ? 'Buy this copy' : 'Buy'}</a>
   <button class="btn claim" type="button" data-claim="${esc(it.id)}">${s.split ? 'Join in' : "I'm getting this"}</button>
 </div>`;
 
@@ -244,7 +251,7 @@ function renderYours(){
     </div>`;
   }).join('');
   const t = '$' + (Number.isInteger(total) ? total : total.toFixed(2));
-  $('cart').innerHTML = rows + `<div class="total"><span>Total${anySplit ? '<small>Split gifts counted at full price</small>' : ''}</span><span>${approx ? '~' : ''}${t}</span></div>`;
+  $('cart').innerHTML = rows + (list.length < 2 ? '' : `<div class="total"><span>Total${anySplit ? '<small>Split gifts counted at full price</small>' : ''}</span><span>${approx ? '~' : ''}${t}</span></div>`);
 }
 
 function render(){
@@ -261,7 +268,7 @@ function render(){
         ${acts(it, s)}</div>`;
       return `<li class="row ${s.cls}" id="item-${esc(it.id)}">
         <span class="name">${esc(it.name)}</span><span class="price">${esc(money(it))}</span>
-        <span class="detail">${esc(it.detail)}</span>
+        <span class="detail">${esc(it.detail)}</span><span class="store">${esc(it.store)}</span>
         <div class="status">${s.status}</div>
         ${acts(it, s)}</li>`;
     }).join('');
