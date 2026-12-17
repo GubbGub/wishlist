@@ -5,7 +5,7 @@
 const SHEET = 'Claims';
 
 function sheet_() {
-  const ss = SpreadsheetApp.getActive();
+  const ss = SpreadsheetApp.getActive() || SpreadsheetApp.openById('1C0b3FEJp3dbd7yXzk3IaJVQL_3k15ow8eA9TtBd_qG0');
   let s = ss.getSheetByName(SHEET);
   if (!s) {
     s = ss.insertSheet(SHEET);
