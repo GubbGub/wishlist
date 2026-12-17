@@ -3,153 +3,109 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jared's wishlist</title>
-<meta name="description" content="Jared's Christmas wishlist: a short list of useful, built-to-last things, grouped by price.">
-<meta name="theme-color" content="#0b1020">
+<title>Jared's list</title>
+<meta name="description" content="A short Christmas list.">
+<meta name="theme-color" content="#0e1630">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b1020;--panel:#121a33;--line:#223058;--ink:#e9ecf5;--soft:#a3adc8;--ai:#2c4a9a;--ai2:#7f9be6;--ok:#8fb3a2}
+:root{--bg:#0e1630;--ink:#e7eaf3;--soft:#8c97b8;--rule:#232f57;--ai:#9fb4ee;--btn:#2b4590}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip}
 a{color:inherit}
-h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;margin:0;letter-spacing:-.01em}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-button{font:inherit;cursor:pointer}
-:focus-visible{outline:2px solid var(--ai2);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:1px solid var(--ai);outline-offset:3px}
+.col{max-width:640px;margin:0 auto;padding:0 24px}
+.mono{font:13px/1.5 "IBM Plex Mono",ui-monospace,monospace;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+header.col{padding:96px 24px 40px;text-align:center}
+h1{font-weight:400;font-size:clamp(52px,11vw,88px);line-height:1;margin:0;letter-spacing:-.01em}
+header p{margin:20px 0 0;color:var(--soft);font-style:italic}
+
+nav.col{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;padding-bottom:32px}
+nav a,nav button{font:13px "IBM Plex Mono",monospace;color:var(--soft);text-decoration:none;background:none;border:0;padding:6px 0}
+nav a:hover,nav button:hover{color:var(--ink)}
+
+h2{font-weight:400;font-style:italic;font-size:24px;margin:56px 0 4px;color:var(--soft)}
+ul{list-style:none;margin:0;padding:0}
+li{padding:18px 0;border-bottom:1px solid var(--rule)}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.name{font-size:23px}
+.detail{color:var(--soft);font-size:17px;margin-top:2px}
+.acts{display:flex;gap:20px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.acts a,.acts button{font:13px "IBM Plex Mono",monospace;background:none;border:0;padding:8px 0;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--rule)}
+.acts a:hover,.acts button:hover{text-decoration-color:var(--ai)}
+.status{font:13px "IBM Plex Mono",monospace;color:var(--ai);margin-top:6px;display:none}
+li.taken .name,li.taken .detail{opacity:.45}
+li.taken .claim{display:none}
+li.taken .status,li.split .status,li.multi .status{display:block}
+.jared .status,.jared .claim{display:none!important}
+.jared li.taken .name,.jared li.taken .detail{opacity:1}
+.undo{text-decoration:underline;margin-left:10px;background:none;border:0;padding:0;font:inherit;color:var(--soft)}
+
+.seed{margin:72px 0 0;padding:40px 0;border-top:1px solid var(--rule);text-align:center}
+.seed .name{font-size:28px}
+.seed p{color:var(--soft);margin:6px 0 18px}
+.pill{display:inline-block;background:var(--btn);color:#fff;text-decoration:none;font:14px "IBM Plex Mono",monospace;padding:12px 20px;border-radius:999px;border:0}
+footer{text-align:center;padding:24px 0 64px}
+
+dialog{border:1px solid var(--rule);border-radius:14px;background:#121c3b;color:var(--ink);padding:28px;width:min(420px,calc(100vw - 32px))}
+dialog::backdrop{background:rgba(5,8,20,.75)}
+dialog h3{font-weight:400;font-size:28px;margin:0}
+dialog p{color:var(--soft);margin:4px 0 18px}
+label{display:block;margin-bottom:6px}
+input[type=text]{width:100%;min-height:48px;font:17px "EB Garamond",Georgia,serif;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:0 14px}
+.chk{display:flex;gap:10px;align-items:center;margin-top:14px}
+.chk input{width:20px;height:20px;accent-color:var(--btn)}
+.dacts{display:flex;gap:16px;justify-content:flex-end;align-items:center;margin-top:22px}
+.dacts .plain{background:none;border:0;font:14px "IBM Plex Mono",monospace;color:var(--soft);padding:10px 4px}
+.err{font:13px "IBM Plex Mono",monospace;color:#f0a8a8;min-height:18px;margin-top:10px}
+.gate{text-align:center}.gate .dacts{justify-content:center}
 </style>
 </head>
 <body>
-
-<style>
-.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(120% 90% at 85% 0%,#1b2b5c 0%,var(--bg) 60%)}
-.hero .wrap{padding-top:64px;padding-bottom:40px}
-.hero h1{font-size:clamp(40px,7vw,64px);line-height:1.02}
-.hero p{color:var(--soft);max-width:56ch;margin:14px 0 0;font-size:17px}
-.note{display:inline-block;margin-top:22px;padding:10px 16px;border:1px solid var(--line);border-radius:14px;font-size:14px;color:var(--ink);background:rgba(44,74,154,.18)}
-.note b{color:var(--ai2);font-weight:600}
-.wave{position:absolute;right:-40px;bottom:-10px;width:min(520px,70vw);opacity:.5;pointer-events:none}
-</style>
-<header class="hero">
-  <svg class="wave" viewBox="0 0 520 160" aria-hidden="true"><g fill="none" stroke="#2c4a9a" stroke-width="2">
-    <path d="M0 120c60-60 120-60 170-20s110 40 150-30 120-70 200 10"/>
-    <path d="M0 140c60-50 120-50 170-15s110 35 150-25 120-60 200 10" opacity=".6"/>
-    <path d="M0 158c60-40 120-40 170-10s110 30 150-20 120-50 200 10" opacity=".35"/></g></svg>
-  <div class="wrap">
-    <h1>Jared's list</h1>
-    <p>Not a long list. I'd rather have a few good things that last. Each one says why I want it, and every link goes straight to the exact one.</p>
-    <div class="note"><b>No rush.</b> Late is completely fine. Nothing needs to arrive by Christmas.</div>
-  </div>
+<header class="col">
+  <h1>Jared's list</h1>
+  <p>Christmas 2026. No rush, late is completely fine.</p>
 </header>
-
-<style>
-.bar{position:sticky;top:0;z-index:5;background:rgba(11,16,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.bar .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
-.bar a{flex:none;text-decoration:none;font-size:14px;padding:8px 14px;border-radius:999px;color:var(--soft);border:1px solid transparent}
-.bar a:hover{color:var(--ink);border-color:var(--line)}
-.mode{margin-left:auto;flex:none;font-size:13px;color:var(--soft);background:none;border:1px solid var(--line);border-radius:999px;padding:8px 12px}
-</style>
-<nav class="bar"><div class="wrap">
-  <a href="#under25">Under $25</a><a href="#mid">$25–75</a><a href="#big">Bigger</a><a href="#seed">Seed money</a>
-  <button class="mode" id="modeBtn" type="button"></button>
-</div></nav>
-
-<style>
-main section{padding:44px 0 8px}
-.tierhead{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:18px}
-.tierhead h2{font-size:32px;line-height:1.1}
-.tierhead span{color:var(--soft);font-size:15px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
-.card{display:flex;flex-direction:column;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
-.card h3{font-size:21px;line-height:1.2}
-.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.price{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
-.detail{color:var(--ai2);font-size:14px}
-.why{color:var(--soft);font-size:15px;margin:0;flex:1}
-.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:12px;font-size:15px;font-weight:500;text-decoration:none;border:1px solid var(--line);background:transparent;color:var(--ink)}
-.btn.pri{background:var(--ai);border-color:var(--ai);color:#fff}
-.btn.pri:hover{background:#3557b0}
-.btn:hover{border-color:var(--ai2)}
-.store{font-size:13px;color:var(--soft)}
-.status{font-size:14px;color:var(--ok);display:none}
-.card.taken{opacity:.55}
-.card.taken .status,.card.split .status,.card.multi .status{display:block}
-.card.taken .claim{display:none}
-.jared .status,.jared .claim{display:none!important}
-.jared .card.taken{opacity:1}
-.undo{background:none;border:0;color:var(--ai2);text-decoration:underline;font-size:14px;padding:0 0 0 6px;min-height:auto}
-</style>
-<main class="wrap" id="list">
-  <section id="under25"><div class="tierhead"><h2>Under $25</h2><span>Small things I'll actually use</span></div><div class="grid" data-tier="under25"></div></section>
-  <section id="mid"><div class="tierhead"><h2>$25–75</h2><span>Useful, built to last</span></div><div class="grid" data-tier="mid"></div></section>
-  <section id="big"><div class="tierhead"><h2>Bigger</h2><span>Happy to have people split these</span></div><div class="grid" data-tier="big"></div></section>
+<nav class="col">
+  <a href="#under25">Under $25</a><a href="#mid">$25 to $75</a><a href="#big">Bigger</a><a href="#seed">Seed money</a>
+  <button type="button" id="modeBtn"></button>
+</nav>
+<main class="col">
+  <section id="under25"><h2>Under $25</h2><ul data-tier="under25"></ul></section>
+  <section id="mid"><h2>$25 to $75</h2><ul data-tier="mid"></ul></section>
+  <section id="big"><h2>Bigger, and fine to split</h2><ul data-tier="big"></ul></section>
+  <section class="seed" id="seed">
+    <div class="name">Seed money</div>
+    <p>Any amount helps. Cash App, or tucked in a card.</p>
+    <a class="pill" id="cashLink" target="_blank" rel="noopener"></a>
+  </section>
 </main>
+<footer class="col mono" id="foot"></footer>
 
-<style>
-.seed{margin:44px 0 0;border-top:1px solid var(--line);background:linear-gradient(180deg,#101836,var(--bg))}
-.seed .wrap{padding-top:48px;padding-bottom:64px;display:grid;gap:18px;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center}
-.seed h2{font-size:36px;line-height:1.1}
-.seed p{color:var(--soft);margin:10px 0 0;max-width:52ch}
-.cash{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px}
-.tag{font-family:Newsreader,Georgia,serif;font-size:30px}
-@media(max-width:720px){.seed .wrap{grid-template-columns:1fr}}
-footer{color:var(--soft);font-size:13px;padding:24px 0 48px;text-align:center}
-</style>
-<section class="seed" id="seed"><div class="wrap">
-  <div>
-    <h2>Seed money</h2>
-    <p>I'm starting to build up savings for college. Any amount goes straight there, and it never runs out, so anyone can give.</p>
-  </div>
-  <div class="cash">
-    <span class="store">Cash App</span>
-    <span class="tag" id="cashtag"></span>
-    <div class="acts">
-      <a class="btn pri" id="cashLink" target="_blank" rel="noopener">Open Cash App</a>
-      <button class="btn" id="copyTag" type="button">Copy</button>
-    </div>
-    <span class="store">Or tuck cash or a check in a card. That works great too.</span>
-  </div>
-</div></section>
-<footer id="foot"></footer>
-
-<style>
-dialog{border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--ink);padding:24px;width:min(420px,calc(100vw - 32px))}
-dialog::backdrop{background:rgba(4,7,16,.7)}
-dialog h3{font-size:24px;margin-bottom:6px}
-dialog p{color:var(--soft);margin:0 0 16px;font-size:15px}
-label{display:block;font-size:14px;color:var(--soft);margin-bottom:6px}
-input[type=text]{width:100%;min-height:48px;font:16px Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:0 14px}
-.chk{display:flex;gap:10px;align-items:center;margin:14px 0 0;color:var(--ink);font-size:15px}
-.chk input{width:20px;height:20px;accent-color:var(--ai)}
-.dacts{display:flex;gap:8px;justify-content:flex-end;margin-top:20px;flex-wrap:wrap}
-.err{color:#f2a3a3;font-size:14px;min-height:20px;margin-top:8px}
-.gate{text-align:center}
-.gate .dacts{justify-content:center}
-</style>
 <dialog id="claimDlg">
-  <form method="dialog" id="claimForm">
+  <form id="claimForm">
     <h3 id="cTitle">I'm getting this</h3>
     <p id="cSub"></p>
-    <label for="cName">Your name (so the family knows)</label>
+    <label for="cName">Your name</label>
     <input type="text" id="cName" autocomplete="given-name" maxlength="40" required>
-    <label class="chk" id="cSplitRow"><input type="checkbox" id="cSplit"> I'm open to splitting it with someone</label>
+    <label class="chk" id="cSplitRow"><input type="checkbox" id="cSplit"> Open to splitting it</label>
     <div class="err" id="cErr"></div>
     <div class="dacts">
-      <button class="btn" value="cancel" type="button" id="cCancel">Cancel</button>
-      <button class="btn pri" id="cOk" type="submit">Yes, I'm getting it</button>
+      <button class="plain" type="button" id="cCancel">Cancel</button>
+      <button class="pill" id="cOk" type="submit">Mark it</button>
     </div>
   </form>
 </dialog>
 <dialog id="gateDlg" class="gate">
   <h3>Who's looking?</h3>
-  <p>Family can quietly mark what they're getting. Jared's view hides all of that.</p>
+  <p>Family can quietly mark what they're getting.</p>
   <div class="dacts">
-    <button class="btn pri" id="asFam" type="button">I'm family</button>
-    <button class="btn" id="asJared" type="button">I'm Jared</button>
+    <button class="pill" id="asFam" type="button">Family</button>
+    <button class="plain" id="asJared" type="button">I'm Jared</button>
   </div>
 </dialog>
 
@@ -164,12 +120,11 @@ const store = {
   set(k,v){ try { localStorage.setItem(k,v); } catch {} }
 };
 const money = it => it.priceLabel || ('$' + (Number.isInteger(it.price) ? it.price : it.price.toFixed(2)));
-
 let items = [], claims = [], current = null;
-const myTickets = () => { try { return JSON.parse(store.get('wl-tickets') || '{}'); } catch { return {}; } };
-const saveTicket = (id, t) => { const m = myTickets(); m[id] = t; store.set('wl-tickets', JSON.stringify(m)); };
+const mine = () => { try { return JSON.parse(store.get('wl-tickets') || '{}'); } catch { return {}; } };
+const keep = (id, t) => { const m = mine(); m[id] = t; store.set('wl-tickets', JSON.stringify(m)); };
+const isJared = () => document.body.classList.contains('jared');
 
-// viewer mode
 function setMode(m){
   store.set('wl-viewer', m);
   document.body.classList.toggle('jared', m === 'jared');
@@ -180,70 +135,54 @@ $('modeBtn').onclick = () => $('gateDlg').showModal();
 $('asFam').onclick = () => { $('gateDlg').close(); setMode('family'); loadClaims(); };
 $('asJared').onclick = () => { $('gateDlg').close(); setMode('jared'); };
 
-// seed money
-$('cashtag').textContent = C.cashtag || '';
+$('cashLink').textContent = C.cashtag || '';
 $('cashLink').href = 'https://cash.app/' + encodeURIComponent(C.cashtag || '');
-$('copyTag').onclick = async () => {
-  try { await navigator.clipboard.writeText(C.cashtag); $('copyTag').textContent = 'Copied'; }
-  catch { $('copyTag').textContent = C.cashtag; }
-};
 
-function claimsFor(id){ return claims.filter(c => c.item === id); }
+const forItem = id => claims.filter(c => c.item === id);
 
 function render(){
-  const jared = document.body.classList.contains('jared');
-  const mine = myTickets();
-  for (const grid of document.querySelectorAll('.grid')) {
-    grid.innerHTML = items.filter(i => i.tier === grid.dataset.tier).map(it => {
-      const cs = jared ? [] : claimsFor(it.id);
-      const firm = cs.filter(c => !c.split);
-      const taken = !it.multi && firm.length > 0;
-      const splitOnly = !it.multi && !taken && cs.length > 0;
-      const names = cs.map(c => esc(c.name)).join(' & ');
+  const tk = mine();
+  for (const ul of document.querySelectorAll('ul[data-tier]')) {
+    ul.innerHTML = items.filter(i => i.tier === ul.dataset.tier).map(it => {
+      const cs = isJared() ? [] : forItem(it.id);
+      const taken = !it.multi && cs.some(c => !c.split);
+      const split = !it.multi && !taken && cs.length > 0;
+      const who = cs.map(c => esc(c.name)).join(' and ');
       let status = '';
-      if (it.multi && cs.length) status = `${names} ${cs.length > 1 ? 'are' : 'is'} getting one`;
-      else if (taken) status = `Taken · ${names} ${cs.length > 1 ? 'are' : 'is'} getting this`;
-      else if (splitOnly) status = `${names} wants to split this. Tap to join in.`;
-      const myClaim = cs.find(c => mine[c.id]);
-      const undo = myClaim ? `<button class="undo" data-undo="${esc(myClaim.id)}" type="button">Undo mine</button>` : '';
-      const cls = ['card', taken ? 'taken' : '', splitOnly ? 'split' : '', it.multi && cs.length ? 'multi' : ''].join(' ');
-      return `<article class="${cls}" id="item-${esc(it.id)}">
-        <div class="row"><h3>${esc(it.name)}</h3><span class="price">${esc(money(it))}</span></div>
+      if (it.multi && cs.length) status = `${who} got one`;
+      else if (taken) status = `${who} ${cs.length > 1 ? 'are' : 'is'} getting this`;
+      else if (split) status = `${who} would split this`;
+      const m = cs.find(c => tk[c.id]);
+      const undo = m ? `<button class="undo" data-undo="${esc(m.id)}" type="button">undo</button>` : '';
+      return `<li class="${taken ? 'taken' : ''} ${split ? 'split' : ''} ${it.multi && cs.length ? 'multi' : ''}" id="item-${esc(it.id)}">
+        <div class="top"><span class="name">${esc(it.name)}</span><span class="mono">${esc(money(it))}</span></div>
         <div class="detail">${esc(it.detail)}</div>
-        <p class="why">${esc(it.why)}</p>
         <div class="status">${status}${undo}</div>
         <div class="acts">
-          <a class="btn pri" href="${esc(it.url)}" target="_blank" rel="noopener">Buy at ${esc(it.store)} →</a>
-          <button class="btn claim" type="button" data-claim="${esc(it.id)}">${splitOnly ? 'Join in' : "I'm getting this"}</button>
+          <a href="${esc(it.url)}" target="_blank" rel="noopener">Buy at ${esc(it.store)}</a>
+          <button class="claim" type="button" data-claim="${esc(it.id)}">${split ? 'Join in' : "I'm getting this"}</button>
         </div>
-      </article>`;
+      </li>`;
     }).join('');
   }
-  const n = items.length;
-  $('foot').textContent = jared
-    ? `${n} things on the list. Claims are hidden in this view.`
-    : `${n} things on the list. Only family sees who's getting what.`;
+  $('foot').textContent = isJared() ? 'Claims are hidden in this view.' : 'Only family sees who is getting what.';
 }
 
-// claim dialog
 document.addEventListener('click', e => {
-  const c = e.target.closest('[data-claim]');
-  if (c) return openClaim(c.dataset.claim);
-  const u = e.target.closest('[data-undo]');
-  if (u) return undo(u.dataset.undo);
+  const c = e.target.closest('[data-claim]'); if (c) return openClaim(c.dataset.claim);
+  const u = e.target.closest('[data-undo]'); if (u) return undo(u.dataset.undo);
 });
 function openClaim(id){
   current = items.find(i => i.id === id);
-  const joining = claimsFor(id).length > 0 && !current.multi;
-  $('cTitle').textContent = joining ? 'Join in on this' : "I'm getting this";
-  $('cSub').textContent = current.name + ' · ' + current.detail;
+  const joining = forItem(id).length > 0 && !current.multi;
+  $('cTitle').textContent = joining ? 'Join in' : "I'm getting this";
+  $('cSub').textContent = current.name + ', ' + current.detail;
   $('cName').value = store.get('wl-name') || '';
   $('cSplitRow').style.display = current.split && !joining ? 'flex' : 'none';
   $('cSplit').checked = false;
   $('cErr').textContent = '';
   $('cOk').disabled = false;
   $('claimDlg').showModal();
-  setTimeout(() => $('cName').focus(), 50);
 }
 $('cCancel').onclick = () => $('claimDlg').close();
 $('claimForm').addEventListener('submit', async e => {
@@ -251,32 +190,21 @@ $('claimForm').addEventListener('submit', async e => {
   const name = $('cName').value.trim();
   if (!name) { $('cErr').textContent = 'Add your name first.'; return; }
   store.set('wl-name', name);
-  const joining = claimsFor(current.id).length > 0 && !current.multi;
+  const joining = forItem(current.id).length > 0 && !current.multi;
   if (!C.claimsUrl) {
-    const msg = `${name} is getting Jared the ${current.name} (${current.detail}). Don't tell him!`;
+    const msg = `${name} is getting Jared the ${current.name} (${current.detail}). Don't tell him.`;
     try { await navigator.clipboard.writeText(msg); $('cErr').textContent = 'Copied. Paste it in the family chat.'; }
     catch { $('cErr').textContent = msg; }
     return;
   }
   $('cOk').disabled = true;
-  const ticket = crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2);
-  const res = await send({ action: 'claim', item: current.id, name, split: joining || $('cSplit').checked, multi: !!current.multi, ticket });
-  if (res && res.ok) {
-    saveTicket(res.id, ticket);
-    render();
-    $('claimDlg').close();
-  } else {
-    $('cErr').textContent = (res && res.error) || "Couldn't save. Check your connection and try again.";
-    $('cOk').disabled = false;
-  }
+  const t = crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2);
+  const res = await send({ action: 'claim', item: current.id, name, split: joining || $('cSplit').checked, multi: !!current.multi, ticket: t });
+  if (res && res.ok) { keep(res.id, t); render(); $('claimDlg').close(); }
+  else { $('cErr').textContent = (res && res.error) || "Couldn't save. Check your connection and try again."; $('cOk').disabled = false; }
 });
-async function undo(id){
-  const ticket = myTickets()[id];
-  if (!ticket) return;
-  await send({ action: 'unclaim', id, ticket });
-}
+async function undo(id){ const t = mine()[id]; if (t) await send({ action: 'unclaim', id, ticket: t }); }
 
-// backend (Google Apps Script web app)
 async function send(body){
   try {
     const r = await fetch(C.claimsUrl, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) });
@@ -286,18 +214,12 @@ async function send(body){
   } catch { return null; }
 }
 async function loadClaims(){
-  if (!C.claimsUrl || document.body.classList.contains('jared')) return;
-  try {
-    const r = await fetch(C.claimsUrl + '?t=' + Date.now());
-    const j = await r.json();
-    claims = j.claims || [];
-    render();
-  } catch {}
+  if (!C.claimsUrl || isJared()) return;
+  try { const j = await fetch(C.claimsUrl + '?t=' + Date.now()).then(r => r.json()); claims = j.claims || []; render(); } catch {}
 }
 document.addEventListener('visibilitychange', () => { if (!document.hidden) loadClaims(); });
 setInterval(loadClaims, 60000);
 
-// boot
 fetch('items.json?t=' + Date.now()).then(r => r.json()).then(list => {
   items = list.sort((a, b) => a.price - b.price);
   const m = store.get('wl-viewer');

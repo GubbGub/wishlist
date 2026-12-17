@@ -2,187 +2,170 @@
   {
     "id": "capo",
     "tier": "under25",
-    "name": "Kyser Quick-Change Capo",
-    "detail": "Black · for 6-string acoustic (KG6B)",
+    "name": "Kyser Quick-Change capo",
+    "detail": "Black",
     "price": 24.95,
     "store": "Musician's Friend",
-    "url": "https://www.musiciansfriend.com/accessories/kyser-quick-change-capo-6-string",
-    "why": "I don't have one, and I'd use it every time I pick up the guitar. Made in Texas and guaranteed for life."
+    "url": "https://www.musiciansfriend.com/accessories/kyser-quick-change-capo-6-string"
   },
   {
     "id": "spotify",
     "tier": "under25",
     "name": "Spotify gift card",
-    "detail": "Any amount: $10, $30 or $60 · emailed instantly",
+    "detail": "Any amount",
     "price": 10,
     "priceLabel": "$10+",
     "store": "Best Buy",
     "url": "https://www.bestbuy.com/site/2800086.p",
-    "why": "Premium is what lets the Garmin play music when I leave my phone at home. The two gifts work together.",
     "multi": true
   },
   {
     "id": "book-enchiridion",
     "tier": "under25",
     "name": "The Enchiridion",
-    "detail": "Epictetus · paperback",
+    "detail": "Epictetus, paperback",
     "price": 5,
     "priceLabel": "~$5",
     "store": "Bookshop.org",
-    "url": "https://bookshop.org/search?keywords=Enchiridion+Epictetus",
-    "why": "The short Stoic handbook Stockdale leaned on. Next on my reading list."
+    "url": "https://bookshop.org/search?keywords=Enchiridion+Epictetus"
   },
   {
     "id": "book-1984",
     "tier": "under25",
     "name": "1984",
-    "detail": "George Orwell · paperback",
+    "detail": "George Orwell, paperback",
     "price": 11,
     "priceLabel": "~$11",
     "store": "Bookshop.org",
-    "url": "https://bookshop.org/search?keywords=1984+George+Orwell",
-    "why": "Captain Smith recommended it at my NROTC interview, and I don't want to let it slip."
+    "url": "https://bookshop.org/search?keywords=1984+George+Orwell"
   },
   {
     "id": "book-factfulness",
     "tier": "under25",
     "name": "Factfulness",
-    "detail": "Hans Rosling · paperback",
+    "detail": "Hans Rosling, paperback",
     "price": 18,
     "priceLabel": "~$18",
     "store": "Bookshop.org",
-    "url": "https://bookshop.org/search?keywords=Factfulness+Hans+Rosling",
-    "why": "How to read the world's data honestly. Bill Gates calls it one of the most important books he's read."
+    "url": "https://bookshop.org/search?keywords=Factfulness+Hans+Rosling"
   },
   {
     "id": "book-idea-factory",
     "tier": "under25",
     "name": "The Idea Factory",
-    "detail": "Jon Gertner · paperback",
+    "detail": "Jon Gertner, paperback",
     "price": 20,
     "priceLabel": "~$20",
     "store": "Bookshop.org",
-    "url": "https://bookshop.org/search?keywords=The+Idea+Factory+Jon+Gertner",
-    "why": "The story of Bell Labs, Claude Shannon and the transistor: the people behind the tech I want to build."
+    "url": "https://bookshop.org/search?keywords=The+Idea+Factory+Jon+Gertner"
   },
   {
     "id": "tee",
     "tier": "mid",
-    "name": "Patagonia Boardshort Logo Pocket Responsibili-Tee",
-    "detail": "Men's · White · Small",
+    "name": "Patagonia pocket tee",
+    "detail": "Boardshort Logo Responsibili-Tee, White, S",
     "price": 49,
     "store": "Backcountry",
-    "url": "https://www.backcountry.com/patagonia-boardshort-logo-pocket-responsibili-tee-mens",
-    "why": "A thick, durable everyday tee made from recycled fabric. Patagonia repairs what they make."
+    "url": "https://www.backcountry.com/patagonia-boardshort-logo-pocket-responsibili-tee-mens"
   },
   {
     "id": "arduino",
     "tier": "mid",
-    "name": "ELEGOO UNO R3 Super Starter Kit",
-    "detail": "Arduino-compatible · board, parts and tutorials",
+    "name": "Arduino starter kit",
+    "detail": "ELEGOO UNO R3 Super Starter Kit",
     "price": 45,
     "priceLabel": "~$45",
     "store": "Amazon",
-    "url": "https://www.amazon.com/dp/B01D8KOZF4",
-    "why": "Hands-on electronics to go with what I'm reading and my microcontroller project. Lots of building in one box."
+    "url": "https://www.amazon.com/dp/B01D8KOZF4"
   },
   {
     "id": "duster",
     "tier": "mid",
-    "name": "WOLFBOX MF50 Electric Air Duster",
-    "detail": "Cordless · rechargeable · replaces canned air",
+    "name": "Electric air duster",
+    "detail": "WOLFBOX MF50",
     "price": 56,
     "priceLabel": "~$56",
     "store": "WOLFBOX",
-    "url": "https://wolfbox.com/products/electric-air-duster-wolfbox-mf50",
-    "why": "Dust is part of why my PC roars like an engine. This cleans it out properly, and I'll use it for years."
+    "url": "https://wolfbox.com/products/electric-air-duster-wolfbox-mf50"
   },
   {
     "id": "polo",
     "tier": "big",
-    "name": "Ralph Lauren Iconic Mesh Polo",
-    "detail": "Classic Fit · Small · New Forest (the dark green) · cotton mesh",
+    "name": "Ralph Lauren polo",
+    "detail": "Classic Fit, Small, New Forest",
     "price": 118,
     "store": "Ralph Lauren",
-    "url": "https://www.ralphlauren.com/men/the-iconic-mesh-polo-shirt---all-fits/401480-P.html",
-    "why": "A classic I can wear without worrying about getting my good Oxfords dirty."
+    "url": "https://www.ralphlauren.com/men/the-iconic-mesh-polo-shirt---all-fits/401480-P.html"
   },
   {
     "id": "chinos",
     "tier": "big",
-    "name": "Ralph Lauren Bedford Stretch Chino",
-    "detail": "Straight Fit · Khaki Tan · 31W × 30L",
+    "name": "Ralph Lauren chinos",
+    "detail": "Bedford, Straight Fit, Khaki Tan, 31 × 30",
     "price": 125,
     "priceLabel": "$125",
     "store": "Ralph Lauren",
-    "url": "https://www.ralphlauren.com/men-clothing-pants/bedford-stretch-chino-pant-%E2%80%93-all-fits/422769-CH.html",
-    "why": "Goes with every Oxford and my loafers. A pair I'll wear for years."
+    "url": "https://www.ralphlauren.com/men-clothing-pants/bedford-stretch-chino-pant-%E2%80%93-all-fits/422769-CH.html"
   },
   {
     "id": "snapt",
     "tier": "big",
-    "name": "Patagonia Daily Quilted Snap-T Pullover",
-    "detail": "Men's · New Navy · Small",
+    "name": "Patagonia Snap-T",
+    "detail": "Daily Quilted, New Navy, Small",
     "price": 169,
     "store": "Al's Sporting Goods",
     "url": "https://www.als.com/patagonia-daily-quilted-snapt-pullover-mens-10621189/p",
-    "why": "Works with jeans or chinos. Warm without being bulky, and it's the one I've wanted for a while.",
     "split": true
   },
   {
     "id": "kindle",
     "tier": "big",
-    "name": "Kindle Paperwhite (2026)",
-    "detail": "16 GB · Graphite",
+    "name": "Kindle Paperwhite",
+    "detail": "2026, 16 GB, Graphite",
     "price": 199.99,
     "store": "Amazon",
     "url": "https://www.amazon.com/dp/B0GHTD6Q5C",
-    "why": "Easy on my eyes at night, no glowing screen. My Kindle library is already on Amazon, and it goes to college without taking any shelf space.",
     "split": true
   },
   {
     "id": "ram",
     "tier": "big",
-    "name": "Corsair Vengeance LPX 32 GB RAM (2 × 16 GB)",
-    "detail": "DDR4-3200 CL16 · model CMK32GX4M2E3200C16 · black",
+    "name": "Computer memory",
+    "detail": "Corsair Vengeance LPX 32 GB (2 × 16) DDR4-3200",
     "price": 269.99,
     "store": "Newegg",
     "url": "https://www.newegg.com/corsair-vengeance-lpx-32gb-ddr4-3200-cas-latency-cl16-desktop-memory-black/p/N82E16820236541",
-    "why": "My PC freezes because it runs out of memory. This fills the two empty slots (48 GB total) so it keeps up with Blender and CAD in college. Already checked that it fits.",
     "split": true
   },
   {
     "id": "grandsoir",
     "tier": "big",
-    "name": "Maison Francis Kurkdjian Grand Soir",
-    "detail": "Eau de Parfum · 2.4 oz / 70 ml",
+    "name": "Grand Soir cologne",
+    "detail": "Maison Francis Kurkdjian, 2.4 oz",
     "price": 275,
     "store": "Macy's",
     "url": "https://www.macys.com/shop/product/?ID=21985005",
-    "why": "My favorite scent. I finally ran out.",
     "split": true
   },
   {
     "id": "gr1",
     "tier": "big",
-    "name": "GORUCK GR1 USA",
-    "detail": "21L · Black · 1000D Cordura",
+    "name": "GORUCK GR1 backpack",
+    "detail": "21L, Black",
     "price": 335,
     "priceLabel": "~$335",
     "store": "Rogue Fitness",
     "url": "https://www.roguefitness.com/goruck-gr-1-usa?sku=GR0156-BLK-21",
-    "why": "My North Face ripped. This one is built to Special Forces standards and repaired for life. It will carry everything through college and NROTC.",
     "split": true
   },
   {
     "id": "garmin",
     "tier": "big",
-    "name": "Garmin Forerunner 170 Music",
-    "detail": "Black · 43 mm",
+    "name": "Garmin running watch",
+    "detail": "Forerunner 170 Music, Black",
     "price": 349.99,
     "store": "REI",
     "url": "https://www.rei.com/product/C13318/garmin-forerunner-170-music",
-    "why": "Real training feedback (readiness, recovery, race predictions) and music on the watch, so I can run without my phone. I'm done with the Apple Watch.",
     "split": true
   }
 ]
